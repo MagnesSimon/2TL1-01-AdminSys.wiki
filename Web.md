@@ -16,4 +16,4 @@ Vérifions que le serveur soit bien lancé et correct:
 * sudo docker ps (cette commande va nous permettre de récupérer le "NAMES")
 * sudo docker inspect NAMES | grep ip (Cette commandes va nous donner l'adresse ip sur laquelle l'images est run)
 
-**_Ici le serveur web nous affiche une page montrant que apache fonctionne mais pas notre page html_**
+**_il faut lancer une autre image avant pour éviter 172.17.0.2_**
