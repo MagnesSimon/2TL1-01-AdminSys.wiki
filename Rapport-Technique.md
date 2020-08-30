@@ -23,12 +23,11 @@ Nous avons d’abord commencé par installer Asterisk pour pouvoir installer le 
 
 Schéma de l’infrastructure réseau :
 
-** (capture.png)**
+![infra](https://github.com/MagnesSimon/blagues/blob/master/Capture.PNG)
 
 Schéma du prototype :
 
-**(prototype.png)**
-
+![test](https://github.com/MagnesSimon/blagues/blob/master/Sch%C3%A9ma%20prototype.PNG)
 
 # Difficultées rencontrées
 
