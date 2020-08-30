@@ -1,4 +1,3 @@
-![test](https://github.com/MagnesSimon/blagues/blob/master/Sch%C3%A9ma%20prototype.PNG)
 
 # Introduction
 
