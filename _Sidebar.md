@@ -16,3 +16,8 @@
 ### VoIP
 * [Installation](https://github.com/MagnesSimon/2TL1-01-AdminSys/wiki/VoIP-Installation)
 * [Configuration](https://github.com/MagnesSimon/2TL1-01-AdminSys/wiki/VoIP-Configuration)
+
+### Rapport
+* [Rapport client](https://github.com/MagnesSimon/2TL1-01-AdminSys/wiki/Rapport-Client)
+* [Rapport Sécurité](https://github.com/MagnesSimon/2TL1-01-AdminSys/wiki/Rapport-s%C3%A9curit%C3%A9)
+* [Rapport Technique](https://github.com/MagnesSimon/2TL1-01-AdminSys/wiki/Rapport-Technique)
