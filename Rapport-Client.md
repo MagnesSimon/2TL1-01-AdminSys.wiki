@@ -10,7 +10,7 @@ Dans le cadre de ce projet, nous allons proposer une architecture qui permet la 
 Notre travail consiste à déployer tous les outils et solution nécessaire pour héberger le site ainsi que le service mail et serveur VoIP. 
 
 Nous aurons donc :
-* 	Un site globale qui est www.woodytoys.be acésssible par tous depuis internet.
+* 	Un site globale qui est www.woodytoys.be accessible par tous depuis internet.
 * 	Un site B2B accessible également depuis internet. Il devra pouvoir avoir accès à une base de données.
 * 	Un site intranet, intranet.woodytoys.be accessible depuis un poste employé en interne.
 
@@ -25,8 +25,8 @@ Coté VoIP les employés doivent communiquer entre eux en interne et pouvoir pas
 Il faudra alors avoir une configuration comme suit :
 * 	Un téléphone IP dans l’atelier et un dans le hangar pour que les ouvriers puissent se joindre.
 * 	Un poste pour la secrétaire, elle doit pouvoir appelé en externe et interne.
-* 	Pour les comptables il leurs faut un numéro chacun pour que l’on puissse joindre le comptable qui est disponible, ils peuvent appeler tout le monde sauf la direction.
-* 	Les commerciaux disposent de poste pour appelr en interne et externe à l’exception du directeur, ils ont également un smartphone pour leurs déplacements. 
+* 	Pour les comptables il leurs faut un numéro chacun pour que l’on puisse joindre le comptable qui est disponible, ils peuvent appeler tout le monde sauf la direction.
+* 	Les commerciaux disposent de poste pour appeler en interne et externe à l’exception du directeur, ils ont également un smartphone pour leurs déplacements. 
 * La direction peu elle appelé tout le monde en interne ou externe, mais pour les joindre il faudra passer par la secrétaire
 * 	Une boite vocale est mise en place pour chacun des employés.
 Mise en œuvre
