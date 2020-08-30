@@ -10,7 +10,7 @@ Le site b2b aurait du être créer via php pour pouvoir être en lien avec une b
 
 # Serveur DNS
 
-Bind9 à été installer via docker sur le vps et est configurer avec ns.wt1-1.ephec-ti.be comme Name Server. Il fonctionne pour les requêtes externe et interne grâce à des views. Le sitze intranet n’est lui pas accessible depuis l’extérieur.
+Bind9 à été installer via docker sur le vps et est configurer avec ns.wt1-1.ephec-ti.be comme Name Server. Il fonctionne pour les requêtes externe et interne grâce à des views. Le site intranet n’est lui pas accessible depuis l’extérieur.
 	
 # Serveur Mail
 
@@ -34,7 +34,7 @@ Schéma du prototype :
 
 ## DNS :
 
-Beaucoup de difficulté avec les installations de chaque serveur, mais en particulier avec le serveur DNS. Malgré avoir suivis différents tutoriels il a été complique de le faire fonctionner pour pouvoir accéder à aux ifférents sites depuis un navigateur web. 
+Beaucoup de difficulté avec les installations de chaque serveur, mais en particulier avec le serveur DNS. Malgré avoir suivis différents tutoriels il a été complique de le faire fonctionner pour pouvoir accéder à aux différents sites depuis un navigateur web. 
 Nous ne sommes malheureusement pas parvenu à tout configurer correctement… Il a été très compliqué de trouver des informations sur les problèmes que nous rencontrions.
 
 ## Mail :
@@ -51,11 +51,11 @@ L’installation du serveur à l’aide d’Asterisk à été assez rapide et fa
 
 ## DNS
 
-Simon à énormément travailler sur tout ce qui est de la mise en place et configuration du ser-veur DNS. Cette tâche à surement été une des plus difficile à commencer étant donné que c’était la première à réaliser et que nous découvrions alors les VPS et Le principe des Docker-file. Quand nous avons rencontré des problèmes de résolveur nous avons alors cherché des solutions au problème à deux en comparant ligne par ligne nos fichiers avec ce que l’on trou-vait sur internet.
+Simon à énormément travailler sur tout ce qui est de la mise en place et configuration du serveur DNS. Cette tâche à surement été une des plus difficile à commencer étant donné que c’était la première à réaliser et que nous découvrions alors les VPS et Le principe des Docker-file. Quand nous avons rencontré des problèmes de résolveur nous avons alors cherché des solutions au problème à deux en comparant ligne par ligne nos fichiers avec ce que l’on trouvait sur internet.
 
 ## Mail
 
-Ce serveur à été mis en place par François pendant que Simon s’occupait encore des pro-blèmes DNS. Pour les configurations nous installation Docker nous avons fait cela en simulta-nées via Discord pour s’assurer que les paramètres encodé était les bons pour correspondre à notre réseau.
+Ce serveur à été mis en place par François pendant que Simon s’occupait encore des problèmes DNS. Pour les configurations nous installation Docker nous avons fait cela en simultanées via Discord pour s’assurer que les paramètres encodé était les bons pour correspondre à notre réseau.
 
 
 ## VoIP
