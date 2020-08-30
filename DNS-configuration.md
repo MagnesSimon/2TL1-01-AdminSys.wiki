@@ -8,3 +8,7 @@ Ce fichier contient l'adresses ip utilisé pour accéder au site interne associ�
 
 * named.conf.local
 Dans ce fichier, nous indiquons depuis quelles adresses notre site est accessible. Nous pouvons donc définir une zone interne.
+
+Site vitrine : http://www.wt1-1.ephec-ti.be/
+Site b2b : http://b2b.wt1-1.ephec-ti.be/
+site interne : http://intranet.wt1-1.ephec-ti.be
