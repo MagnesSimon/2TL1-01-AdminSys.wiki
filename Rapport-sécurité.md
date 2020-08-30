@@ -19,4 +19,4 @@ Server web
 N’autorisé que des connexions en https pour assurer la sécurisation du trafic de data.
 Installation fail2Ban Ce service nous aurait permis d’éviter les intrusions en bannissant l’hôte qui a fait trop de tentatives de connexion erroné.
 Firewall
-Bloqué les tous les ports à l’exception des ports que nous aurions décider de laisser ouvert, de cette manière toute connexion provenant d’un autre 
+Bloqué les tous les ports à l’exception des ports que nous aurions décidé de laisser ouvert, de cette manière toute connexion provenant d’un autre 
