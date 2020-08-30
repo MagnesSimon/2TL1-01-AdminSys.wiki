@@ -14,7 +14,7 @@ Bind9 a été installer via docker sur le vps et est configurer avec ns.wt1-1.ep
 	
 # Serveur Mail
 
-Nous avons installé Postfix Dovecot apache2 ainsi que php7.4 pour le fonctionnement de notre serveur.
+Nous avons installé Postfix Dovecot apache2 ainsi que php7.4 pour le fonctionnement de notre serveur. Squirrelmail a également été installer.
 
 # Serveur VoIP
 
